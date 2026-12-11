@@ -14,7 +14,7 @@ Shuttle Sprint is a 60-second badminton mini game for events. You play against a
 ## How we built it
 Plain HTML5 Canvas and vanilla JavaScript ES modules. No build step, no framework, no external CDN. Every visual (sky, clouds, court, players, shuttle, particles, UI) is drawn procedurally in canvas, and every sound effect is synthesized with WebAudio, so the project contains no third-party art or audio files. The layout is a fixed 16:9 canvas that scales to a 1080p TV or a tablet. We used an AI coding assistant (Claude Code) during development.
 
-JetBrains tools: TODO - describe exactly which JetBrains tools were used and how. We will not claim any until it is true.
+JetBrains tools: IntelliJ IDEA (free edition) is the project IDE; the project was opened and reviewed in it, and its `.idea/` configuration is committed as evidence. The code was written with an AI coding agent (Claude Code) in the same project. We do not claim use of Junie, JetBrains Air or AI Assistant.
 
 ## Challenges
 - Making timing feel fair: the ring, the dot and the timing windows had to be readable at a glance.

@@ -75,11 +75,8 @@ Optional URL parameter: `?seed=123` makes the CPU and demo bot deterministic.
 
 ## JetBrains tools used
 
-> TODO: not filled in yet. Do not claim anything here until it is true.
->
-> - TODO: which JetBrains IDE(s) / tools were used (e.g. WebStorm, Junie, AI Assistant, Kotlin/Compose tooling, etc.)
-> - TODO: what each was used for in this project
-> - TODO: link or screenshot evidence for the submission
+- **IntelliJ IDEA (free edition)** is the project IDE. The project was opened in IntelliJ IDEA on 2026-12-11; its project configuration (`.idea/`) is committed in this repository as evidence. IntelliJ IDEA was used to open, browse and review the source files and the project's Git history.
+- The game code itself was written with an AI coding agent (Claude Code) working in the same project folder. We are not claiming use of Junie, JetBrains Air or AI Assistant.
 
 ## License
 
